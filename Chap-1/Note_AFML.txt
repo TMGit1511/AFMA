@@ -1,0 +1,14 @@
+ backtest overfitting
+
+
+Chap 2 
+
+- chuyển đổi dữ liệu thô, phi cấu trúc thành dữ liệu dạng bảng có thuộc tính thống kê tối ưu cho các thuật toán Học máy 
+
+Tái dựng sổ lệnh (Order Book Reconstruction) theo từng mốc thời gian 
+
+Nhận dạng Footprint : twap , vwap , 
+
+
+Bar ; ngưỡng / quy tắc 
+
